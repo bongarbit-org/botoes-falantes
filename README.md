@@ -83,8 +83,6 @@ A sessão do Ableton Live, com os samples, está em [`Ableton Live/Botoes Falant
 2. Abra `Botoes Falantes.als` no **Ableton Live 12 Suite**. A sessão foi salva na versão 12.2.7 e usa o Sampler e o LFO do Max for Live.
 3. A faixa recebe MIDI de qualquer entrada e canal.
 
-O reverb do retorno A é o plugin pago ValhallaVintageVerb, que não está incluído. Sem ele, a sessão toca sem esse reverb, e você pode pôr outro no lugar.
-
 Sem o Ableton, use qualquer programa que receba MIDI, no canal 10. O
 [Bongarbit Sampler](https://github.com/bongarbit-org/bongarbit-sampler), em desenvolvimento, busca dispensar o computador.
 
