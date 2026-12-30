@@ -104,9 +104,6 @@ Sem o Ableton, use qualquer programa que receba MIDI, no canal 10. O
 ![Protótipos de papelão](docs/fotos/prototipos-de-papelao.jpg)
 *Protótipos de papelão do Agbaixo e dos Botões Falantes (23/09/2023)*
 
-![Agbaixo e Botões Falantes na Feira das Mulheres Pretas](docs/fotos/feira-das-mulheres-pretas.jpg)
-*O Agbaixo e os Botões Falantes no encerramento da oficina, na Feira das Mulheres Pretas (14/10/2023)*
-
 ## Licença
 
 Licença própria do Bongarbit, em [LICENSE](LICENSE). O instrumento nasceu dos conhecimentos do Quilombo Urbano da Xambá.
