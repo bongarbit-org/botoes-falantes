@@ -2,6 +2,9 @@
 
 Controlador MIDI de três botões do [Bongarbit](https://www.instagram.com/bongarbit/), tocado sob o braço como um tambor falante. Precisa de um computador para soar.
 
+![Os Botões Falantes entre os galhos de uma árvore](docs/fotos/botoes-falantes-na-arvore.jpg)
+*Os Botões Falantes entre os galhos de uma árvore do Centro de Arte e Cultura Grupo Bongar - Guitinho da Xambá, em Olinda (foto de João Tragtenberg, 20/08/2024)*
+
 ![Ninho Brown e Netinho](docs/fotos/ninho-brown-e-netinho-praca-do-arsenal.jpg)
 *Ninho Brown Xambá e Netinho da Xambá com o Agbaixo e os Botões Falantes, na Praça do Arsenal, no Recife (foto de Miguel Mendes, 28/01/2024)*
 
