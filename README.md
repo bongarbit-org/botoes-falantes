@@ -77,7 +77,15 @@ Para testar cada parte sozinha, use `testeBotao`, `testePiezo` e `testeSensor`, 
 
 ## Som
 
-A sessão do Ableton Live está sendo preparada e ainda não está aqui. Sem ela, use qualquer programa que receba MIDI, no canal 10. O
+A sessão do Ableton Live, com os samples, está em [`Ableton Live/Botoes Falantes Project`](Ableton%20Live/Botoes%20Falantes%20Project): as três páginas de sons, nas notas 60 a 68.
+
+1. Baixe o repositório inteiro (`Code > Download ZIP`) e não tire o arquivo `.als` da pasta, para o Live achar os samples.
+2. Abra `Botoes Falantes.als` no **Ableton Live 12 Suite**. A sessão foi salva na versão 12.2.7 e usa o Sampler e o LFO do Max for Live.
+3. A faixa recebe MIDI de qualquer entrada e canal.
+
+O reverb do retorno A é o plugin pago ValhallaVintageVerb, que não está incluído. Sem ele, a sessão toca sem esse reverb, e você pode pôr outro no lugar.
+
+Sem o Ableton, use qualquer programa que receba MIDI, no canal 10. O
 [Bongarbit Sampler](https://github.com/bongarbit-org/bongarbit-sampler), em desenvolvimento, busca dispensar o computador.
 
 ## Quem fez
