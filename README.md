@@ -77,7 +77,7 @@ Para testar cada parte sozinha, use `testeBotao`, `testePiezo` e `testeSensor`, 
 
 ## Som
 
-A sessão do Ableton Live, com os samples, está em [`Ableton Live/Botoes Falantes Project`](Ableton%20Live/Botoes%20Falantes%20Project): as três páginas de sons, nas notas 60 a 68.
+A sessão do Ableton Live, de autoria de Miguel Mendes, está com os samples em [`Ableton Live/Botoes Falantes Project`](Ableton%20Live/Botoes%20Falantes%20Project): as três páginas de sons, nas notas 60 a 68.
 
 1. Baixe o repositório inteiro (`Code > Download ZIP`) e não tire o arquivo `.als` da pasta, para o Live achar os samples.
 2. Abra `Botoes Falantes.als` no **Ableton Live 12 Suite**. A sessão foi salva na versão 12.2.7 e usa o Sampler e o LFO do Max for Live.
@@ -94,7 +94,7 @@ Sem o Ableton, use qualquer programa que receba MIDI, no canal 10. O
 | Gesto do tambor falante | reconhecido por Ninho Brown Xambá no protótipo de papelão de Joãozinho Xambá |
 | Mudar a altura pelo aperto | Jota sugeriu um potenciômetro; João Tragtenberg, o sensor de distância |
 | Cano de PVC flexível | ideia de Tarta de Melo |
-| Som | Miguel Mendes |
+| Som e sessão do Ableton Live | Miguel Mendes |
 | Trilhas da placa | soldadas pelo grupo da oficina |
 | Eletrônica e programação | João Tragtenberg |
 
