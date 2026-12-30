@@ -77,9 +77,9 @@ Para testar cada parte sozinha, use `testeBotao`, `testePiezo` e `testeSensor`, 
 
 ## Som
 
-A sessão do Ableton Live, de autoria de Miguel Mendes, está com os samples em [`Ableton Live/Botoes Falantes Project`](Ableton%20Live/Botoes%20Falantes%20Project): as três páginas de sons, nas notas 60 a 68.
+A sessão do Ableton Live, de autoria de Miguel Mendes, está com os samples em [`Ableton Live/Botoes Falantes Project.zip`](Ableton%20Live/Botoes%20Falantes%20Project.zip): as três páginas de sons, nas notas 60 a 68.
 
-1. Baixe o repositório inteiro (`Code > Download ZIP`) e não tire o arquivo `.als` da pasta, para o Live achar os samples.
+1. Baixe o zip e descompacte. Não tire o arquivo `.als` da pasta, para o Live achar os samples.
 2. Abra `Botoes Falantes.als` no **Ableton Live 12 Suite**. A sessão foi salva na versão 12.2.7 e usa o Sampler e o LFO do Max for Live.
 3. A faixa recebe MIDI de qualquer entrada e canal.
 
